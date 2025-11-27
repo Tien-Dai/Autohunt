@@ -107,7 +107,7 @@ a {
     gap: 40px;
     position: absolute;
     margin-top: 250px;
-    margin-left: 150px;
+    margin-left: 200px;
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
         url('./accets/img/bgr2 '); border-radius: 10px;
@@ -117,8 +117,6 @@ a {
     background-repeat: no-repeat;
     
 }
-
-/* Sidebar Filter */
 .filter-sidebar {
     width: 391px;
     height: 1314px;
@@ -127,14 +125,12 @@ a {
     padding: 20px;
 }
 
-/* Main content area */
 .main-content {
     display: flex;
     flex-direction: column;
     gap: 30px;
 }
 
-/* Search Bar */
 .search-bar {
     width: 761px;
     height: 48px;
@@ -155,8 +151,6 @@ a {
     color: white;
     outline: none;
 }
-
-/* Car Card (popup) */
 .car-card {
     width: 761px;
     height: 246px;
@@ -177,7 +171,6 @@ a {
 
 }
 
-/* Image placeholder */
 .car-img img {
     width: 299px;
     height: 214px;
@@ -186,7 +179,6 @@ a {
     padding-top: 10px;
 }
 
-/* Info */
 .car-info {
     width: 60%;
 }
@@ -210,20 +202,15 @@ a {
 }
 
 .filter-container {
-    /* Kích thước theo yêu cầu */
     width: 391px;
     height: 1314px;
 
-    /* Phong cách nền tối */
     background-color: #12232e;
-    /* Nền tối hơn */
     color: #f1f1f1;
-    /* Màu chữ sáng */
     padding: 10px 0;
     font-family: Arial, sans-serif;
 
     box-sizing: border-box;
-    /* Đảm bảo padding không làm tăng kích thước */
 }
 
 .filter-header {
@@ -236,12 +223,9 @@ a {
     color: #e0e0e0;
 }
 
-/* --- Filter Group Styling --- */
-
 .filter-group {
     padding: 10px 20px;
     border-bottom: 1px solid #283440;
-    /* Đường phân cách giữa các nhóm */
     margin-bottom: 5px;
 }
 
@@ -267,8 +251,6 @@ a {
     background-color: #121c25;
 }
 
-/* --- Search Bar Styling (Header) --- */
-
 .search-section {
     display: flex;
     align-items: center;
@@ -290,35 +272,28 @@ a {
     color: #7f8c8d;
 }
 
-/* --- Input Field Styling (Brand Search) --- */
 
 .filter-group input[type="text"] {
     width: 95%;
     padding: 8px;
     margin-bottom: 10px;
     background-color: #1e2a36;
-    /* Màu nền ô tìm kiếm */
     border: 1px solid #3d4a58;
     color: #f1f1f1;
     border-radius: 4px;
     outline: none;
 }
 
-/* --- Checkbox Styling --- */
 
 .filter-group input[type="checkbox"] {
     margin-right: 10px;
-    /* Tùy chỉnh checkbox để khớp với giao diện (có thể khó với CSS thuần) */
     accent-color: #007bff;
-    /* Màu nổi bật của checkbox (ví dụ: màu xanh) */
 }
 
-/* --- See More Link --- */
 
 .see-more {
     display: block;
     color: #007bff;
-    /* Màu xanh nổi bật */
     text-decoration: none;
     padding: 5px 0 10px 0;
     font-size: 0.9em;
@@ -328,10 +303,8 @@ a {
     text-decoration: underline;
 }
 
-/* --- Collapsed Filters (Các filter ẩn) --- */
 
 .filter-group.collapsed {
-    /* Loại bỏ nội dung checkbox/input để chỉ hiển thị tiêu đề */
     padding: 15px 20px;
 }
 
@@ -340,11 +313,9 @@ a {
     display: none;
 }
 
-/* --- Price Range Styling --- */
 
 .price-range {
     padding-bottom: 30px;
-    /* Thêm padding cho slider */
 }
 
 .range-display {
@@ -356,10 +327,8 @@ a {
 .slider-track {
     position: relative;
     height: 10px;
-    /* Tùy chỉnh slider là phần khó nhất với CSS thuần, đây chỉ là phần khung */
 }
 
-/* --- Reset Button --- */
 
 .reset-button {
     width: 90%;

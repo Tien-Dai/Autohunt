@@ -106,7 +106,7 @@ a {
     gap: 40px;
     position: absolute;
     margin-top: 250px;
-    margin-left: 150px;
+    margin-left: 200px;
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
         url('./accets/img/bgr4'); border-radius: 10px;
