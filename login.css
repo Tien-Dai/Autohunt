@@ -108,7 +108,7 @@ input {
 /* FOOTER */
 footer {
     width: 100%;
-    background: #142331;
+    background: #1b3444;
     padding-top: 40px;
 }
 
@@ -163,11 +163,6 @@ footer p {
 .logo img {
     height: 40px;
 }
-.logo img :hover{
-    transform: translateY(-5px);
-    transition: 0.3s;
-}
-
 
 .menu {
     display: flex;
