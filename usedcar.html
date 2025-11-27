@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./usedcar.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="navbar">
+            <a href="./index.html">
+
+                <div class="logo">
+                    <img src="./accets/img/logo.png" alt="Logo" />
+                </div>
+            </a>
+
+            <div class="menu">
+                <a href="./newcar.html">New Cars</a>
+                <a href="./usedcar.html" class="active">Used Cars</a>
+                <a href="./compare.html">Compare</a>
+                <a href="#">Sell</a>
+                <a href="#">Article ▼</a>
+            </div>
+
+            <div class="right-section">
+                <a href="./login.html">
+                    <div class="right-box">
+                        <img src="./accets/img/login.png" alt="icon" /> Sign In
+                    </div>
+
+                </a>
+                <div class="right-box">
+                    <img src="./accets/img/nn" alt="icon" /> EN ▼
+                </div>
+            </div>
+            <div class="first">
+                <h1>Used Cars</h1>
+                <p>Homepage - Used Cars</p>
+            </div>
+
+        </div>
+
+    </div>
+    <div class="newcar">
+        <!-- Sidebar Filter -->
+        <aside class="filter-sidebar">
+            <div class="filter-container">
+                <div class="filter-header">
+                    <h2 style="color: #fff;">Filter</h2>
+
+                </div>
+
+                <div class="filter-group search-section">
+                    <i class="search-icon">🔍</i>
+                    <input type="text" placeholder="Search">
+                </div>
+
+                <div class="filter-group">
+                    <div class="filter-title">Year <span class="arrow-icon">v</span></div>
+                    <label><input type="checkbox" > 2016</label>
+                    <label><input type="checkbox"> 2017</label>
+                    <label><input type="checkbox"> 2018</label>
+                    <label><input type="checkbox"> 2019</label>
+                    <a href="#" class="see-more">See More</a>
+                </div>
+
+                <div class="filter-group">
+                    <div class="filter-title">Brand <span class="arrow-icon">^</span></div>
+                    <input type="text" placeholder="Search here">
+                    <label><input type="checkbox"> Audi</label>
+                    <label><input type="checkbox"> BMW</label>
+                    <label><input type="checkbox"> Chevrolet</label>
+                    <label><input type="checkbox"> Ford</label>
+                    <a href="#" class="see-more">See More</a>
+                </div>
+
+                <div class="filter-group option">
+                    <div class="filter-title">Model <span class="arrow-icon">v</span></div>
+                </div>
+                <div class="filter-group option">
+                    <div class="filter-title">Body Type <span class="arrow-icon">v</span></div>
+                </div>
+                <div class="filter-group option">
+                    <div class="filter-title">Transmission <span class="arrow-icon">v</span></div>
+                </div>
+                <div class="filter-group option">
+                    <div class="filter-title">Fuel Type <span class="arrow-icon">v</span></div>
+                </div>
+                <div class="filter-group option">
+                    <div class="filter-title">Drivetrain <span class="arrow-icon">v</span></div>
+                </div>
+                <div class="filter-group option">
+                    <div class="filter-title">Passenger Capacity <span class="arrow-icon">v</span></div>
+                </div>
+                <div class="filter-group option">
+                    <div class="filter-title">Exterior Color <span class="arrow-icon">v</span></div>
+                </div>
+
+                <div class="filter-group price-range">
+                    <div class="filter-title">Price Range</div>
+                    <div class="range-display">$5.0 - $3,000,000.00</div>
+                    <div class="slider-track">
+
+                        <input type="range" min="5" max="3000000" value="3000000" class="slider">
+                    </div>
+                </div>
+
+                <button class="reset-button">Reset Filter</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Search Bar -->
+            <div class="search-bar">
+                <input type="text" placeholder="Search">
+            </div>
+
+            <!-- Popup Card 1 -->
+            <div class="car-card">
+                <div class="car-img">
+                    <img src="./accets/img/car11.png" alt="">
+                </div>
+                <div class="car-info">
+                    <h3>Tesla Model 3 Standard Range Plus</h3>
+                    <p class="price">$57,148</p>
+                    <p>2020 • Rear-wheel Drive • Electric</p>
+                    <p>Florida, USA</p>
+                    <div class="rating">★★★★★ <small>(12 Reviews)</small></div>
+                </div>
+            </div>
+
+            <!-- Popup Card 2 -->
+            <div class="car-card">
+                <div class="car-img">
+                    <img src="./accets/img/car12.png" alt="">
+                </div>
+                <div class="car-info">
+                    <h3>Ford F-250 Super Duty</h3>
+                    <p class="price">$82,089</p>
+                    <p>2021 • Four-wheel Drive • Diesel</p>
+                    <p>Milan, Italy</p>
+                    <div class="rating">★★★★★ <small>(12 Reviews)</small></div>
+                </div>
+            </div>
+
+            <!-- Popup Card 3 -->
+            <div class="car-card">
+                <div class="car-img">
+                    <img src="./accets/img/car13.png" alt="">
+                </div>
+                <div class="car-info">
+                    <h3>Honda Pilot Touring 7-Passenger</h3>
+                    <p class="price">$43,735</p>
+                    <p>2021 • All-wheel Drive • Gasoline</p>
+                    <p>Caracas, Venezuela</p>
+                    <div class="rating">★★★★★ <small>(12 Reviews)</small></div>
+                </div>
+            </div>
+            <div class="car-card">
+                <div class="car-img">
+                    <img src="./accets/img/car14.png" alt="">
+                </div>
+                <div class="car-info">
+                    <h3>Chevrolet Equinox LS</h3>
+                    <p class="price">$17,978</p>
+                    <p>2021 • All-wheel Drive • Gasoline</p>
+                    <p>Caracas, Venezuela</p>
+                    <div class="rating">★★★★★ <small>(12 Reviews)</small></div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+
+    <footer>
+        <div class="footer-top">
+            <img src="./accets/img/logo.png" class="footer-logo">
+        </div>
+
+        <div class="footer-content">
+            <div class="column">
+                <h4>ABOUT US</h4>
+                <p>FAQ</p>
+                <p>CONTACT</p>
+            </div>
+
+            <div class="column">
+                <h4>CUSTOMER SERVICE</h4>
+                <p>info@car.com</p>
+                <p>240-865-3730</p>
+            </div>
+
+            <div class="column">
+                <h4>3926 Calvin Street, Baltimore, Maryland, 21201, United States</h4>
+                <div class="social-footer">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+
+        <p class="copyright">2021 Autohunt. All Rights Reserved</p>
+    </footer>
+</body>
+
+</html>

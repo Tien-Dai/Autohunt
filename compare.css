@@ -1,0 +1,351 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #0a0a0a;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.navbar {
+    width: 100%;
+    height: 54px;
+    margin: 0 auto;
+    background: #0a0a0a;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 213px;
+    box-sizing: border-box;
+    z-index: 9999;
+}
+
+.logo img {
+    height: 40px;
+}
+.logo img :hover{
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+
+.menu {
+    display: flex;
+    gap: 40px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding-bottom: 4px;
+    position: relative;        
+    display: inline-block;
+
+}
+
+.menu a:hover {
+    border-bottom: 2px solid #00aaff;
+    transform: translateY(-5px);
+}
+
+a {
+    text-decoration: none;
+}
+.menu a.active::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #00aaff; 
+    border-radius: 2px;
+}
+
+.right-section {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.right-box {
+
+    padding: 6px 14px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: white;
+    font-size: 14px;
+}
+
+.right-box img {
+    width: 14px;
+}
+
+.first {
+   margin-left: 200px;
+    color: white;
+    margin-top: 50px;
+    position: absolute;
+    position: fixed;
+    width: 1150px;
+    z-index: 9999;
+    background-color: #0a0a0a;
+    border-bottom: 1px solid #23323d;
+    
+    
+
+
+}
+
+.compare-section {
+
+    gap: 40px;
+    position: absolute;
+    margin-top: 250px;
+    margin-left: 350px;
+    color: #fff;
+     
+}
+
+/* Car cards */
+.compare-cards {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+    cursor: pointer;
+}
+
+.compare-cards :hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.car-card,
+.add-card {
+    width: 300px;
+    height: 320px;
+    background: #0e1a24;
+    border: 1px solid #2a3c49;
+    padding: 10px;
+    position: relative;
+}
+
+.car-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-bottom: 1px solid #23323d;
+}
+
+.car-title {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.car-price {
+    margin-top: 5px;
+    color: #00b8ff;
+}
+
+.remove-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #c62828;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.add-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.add-icon {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+/* Accordion */
+.accordion .acc-item {
+    border: 1px solid #1f2d36;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #0d1821;
+}
+
+.acc-header {
+    padding: 15px 20px;
+    font-size: 20px;
+    background: #13202c;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    border-bottom: 1px solid #1b2b36;
+}
+
+.acc-body {
+    padding: 20px;
+    display: block;
+}
+
+.acc-table .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    background: #142331;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.label {
+    color: #7db9d6;
+}
+
+.image {
+    color: #fff;
+    text-align: center;
+    background-color: #071620;
+    width: 100%;
+    height: 500px;
+    border-radius: 5px;
+
+}
+
+.image h2 {
+    padding: 20px 0px;
+    border-bottom: 1px solid #e4e9ec;
+}
+
+
+
+.container {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.column {
+    /* Mỗi cột chiếm một nửa không gian và sử dụng flex để sắp xếp nội dung */
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    /* Sắp xếp các mục theo chiều dọc */
+    padding: 15px;
+    border-radius: 5px;
+    /* Nền nhẹ hơn cho mỗi cột nếu cần phân biệt rõ hơn */
+    /* background-color: #1a2b3c; */
+}
+
+.image-grid {
+    /* Thiết lập lưới cho hình ảnh (2x2) */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* Hai cột có chiều rộng bằng nhau */
+    gap: 10px;
+    /* Khoảng cách giữa các hình ảnh */
+    margin-bottom: 20px;
+    /* Khoảng cách trên liên kết "See more" */
+}
+
+.image-item {
+    /* Đảm bảo hình ảnh được cắt hoặc chứa gọn trong hộp của nó */
+    overflow: hidden;
+    border-radius: 3px;
+    /* Tỷ lệ khung hình cố định (ví dụ: 4:3) để giữ kích thước ô lưới nhất quán */
+    position: relative;
+    padding-bottom: 75%;
+    /* 3/4 = 75%, cho tỷ lệ 4:3 */
+    height: 0;
+}
+
+.image-item img {
+    /* Đảm bảo hình ảnh lấp đầy không gian ô lưới và duy trì tỷ lệ */
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Cắt hình ảnh để lấp đầy, không làm biến dạng */
+    display: block;
+}
+
+.see-more {
+    /* Định dạng liên kết "See more" */
+    color: #4da6ff;
+    /* Màu xanh dương cho liên kết */
+    text-align: center;
+    text-decoration: none;
+    /* Bỏ gạch chân */
+    padding: 10px 0;
+    margin-top: auto;
+    /* Đẩy liên kết xuống cuối cột */
+    font-size: 16px;
+}
+
+.see-more:hover {
+    text-decoration: underline;
+}
+
+footer {
+    width: 100%;
+    background: #142331;
+    margin-top: 1900px;
+    position: absolute;
+    color: white;
+}
+
+.footer-top {
+    text-align: center;
+}
+
+.footer-logo {
+    width: 180px;
+}
+.menu a:hover {
+    border-bottom: 2px solid #00aaff;
+    transform: translateY(-5px);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 100px;
+    text-align: left;
+    border-top: 1px solid rgb(119, 117, 117);
+    border-bottom: 1px solid rgb(119, 117, 117);
+}
+
+.column h4 {
+    margin-bottom: 10px;
+}
+
+.social-footer i {
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+footer p {
+    opacity: 0.7;
+}
+
+.copyright {
+    text-align: center;
+}
+
